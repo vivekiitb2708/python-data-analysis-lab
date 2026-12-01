@@ -1,11 +1,8 @@
 # Python Data Analysis Lab
 
-Maintainer: Vivek Kumar Verma.
-
-An AI-assisted learning project for cleaning CSV measurements, reporting
-sample statistics, and fitting a straight-line calibration model.
-This implementation, example dataset, tests, and documentation were newly
-written for this project; they do not reuse the reference repository's files.
+A Python toolkit for cleaning CSV measurements, calculating descriptive
+statistics, and fitting a straight-line calibration model. It reports rejected
+rows and exports analysis results as JSON, using only the Python standard library.
 
 ## Run
 
@@ -52,8 +49,3 @@ Run the command above before reporting a passing test count.
 
 Change one valid absorbance measurement, rerun the analysis, and explain
 why the slope and R-squared change. Add a test for a CSV with only invalid rows.
-
-## Authorship
-
-Prepared with AI assistance for Vivek Kumar Verma's portfolio learning.
-Review, run, and extend the implementation before describing your personal contributions.

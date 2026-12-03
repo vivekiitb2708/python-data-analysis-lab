@@ -49,3 +49,7 @@ Run the command above before reporting a passing test count.
 
 Change one valid absorbance measurement, rerun the analysis, and explain
 why the slope and R-squared change. Add a test for a CSV with only invalid rows.
+
+## December 2026 extension
+
+AI-assisted `response_pipeline.py` adds JSONL validation of supplied model-output records, eight rejection categories, duplicate detection, and per-model/category summaries. Run `python response_pipeline.py` for a 1,000-record synthetic fixture or `python response_pipeline.py input.jsonl` for supplied records. Expected fixture counts: 900 accepted, 100 rejected; not production metrics. Ten additional unit tests are included. Existing scientific CSV analysis is unchanged.

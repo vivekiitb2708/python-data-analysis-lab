@@ -1,5 +1,7 @@
 # Python Data Analysis Lab
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Launch_DataLens-5965B0?style=for-the-badge)](https://vivekiitb2708.github.io/python-data-analysis-lab/web/)
+
 [![Python Tests](https://github.com/vivekiitb2708/python-data-analysis-lab/actions/workflows/portfolio-tests.yml/badge.svg)](https://github.com/vivekiitb2708/python-data-analysis-lab/actions/workflows/portfolio-tests.yml)
 
 A Python toolkit for cleaning CSV measurements, calculating descriptive
@@ -59,3 +61,13 @@ AI-assisted `response_pipeline.py` adds JSONL validation of supplied model-outpu
 ## Continuous integration
 
 A successful GitHub Actions workflow run has been verified. See the status badge above for the latest run. Synthetic data and tests do not establish production performance.
+
+## DataLens — interactive browser studio
+
+Interactive measurement cleaning, descriptive statistics, regression scatterplot, downloadable report and JSONL validation. Browser supports simple unquoted numeric CSV, bounded rows and scaled values; full CSV parsing remains in Python. Rejection reason wording may differ.
+
+The responsive website includes animated graphics, charts or evaluation bars, hover transitions and reduced-motion support. It is an AI-assisted educational implementation; no backend or API keys are required.
+
+From the repository root, run `python -m http.server 8001 --bind 127.0.0.1` and open [http://127.0.0.1:8001/web/](http://127.0.0.1:8001/web/). Enable GitHub Pages from main / (root) in Settings → Pages to publish the live demo.
+
+Run `node web/test.js` with Node.js 22 and Python installed. CI checks the original Python tests and the browser logic on Windows and Ubuntu. This is logic-level verification, not full browser interaction testing.

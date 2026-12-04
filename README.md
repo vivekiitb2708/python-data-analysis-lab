@@ -1,5 +1,7 @@
 # Python Data Analysis Lab
 
+[![Python Tests](https://github.com/vivekiitb2708/python-data-analysis-lab/actions/workflows/portfolio-tests.yml/badge.svg)](https://github.com/vivekiitb2708/python-data-analysis-lab/actions/workflows/portfolio-tests.yml)
+
 A Python toolkit for cleaning CSV measurements, calculating descriptive
 statistics, and fitting a straight-line calibration model. It reports rejected
 rows and exports analysis results as JSON, using only the Python standard library.
@@ -42,8 +44,7 @@ The perfect fit was deliberately constructed and is not evidence of predictive q
 
 ## Validation status
 
-Nine unit tests are supplied. They have not yet been executed in the preparation session.
-Run the command above before reporting a passing test count.
+Nine original unit tests are supplied, with ten additional response-pipeline tests. A successful GitHub Actions run has been verified; see the linked workflow for current results.
 
 ## Learning exercise
 
@@ -53,3 +54,8 @@ why the slope and R-squared change. Add a test for a CSV with only invalid rows.
 ## December 2026 extension
 
 AI-assisted `response_pipeline.py` adds JSONL validation of supplied model-output records, eight rejection categories, duplicate detection, and per-model/category summaries. Run `python response_pipeline.py` for a 1,000-record synthetic fixture or `python response_pipeline.py input.jsonl` for supplied records. Expected fixture counts: 900 accepted, 100 rejected; not production metrics. Ten additional unit tests are included. Existing scientific CSV analysis is unchanged.
+
+
+## Continuous integration
+
+A successful GitHub Actions workflow run has been verified. See the status badge above for the latest run. Synthetic data and tests do not establish production performance.
